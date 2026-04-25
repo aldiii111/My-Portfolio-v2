@@ -1,0 +1,39 @@
+/* Base styles that Tailwind doesn't handle natively without plugins */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* For fixed header */
+}
+
+/* Hide scrollbar for cleaner look, optional */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #ffffff; 
+}
+::-webkit-scrollbar-thumb {
+    background: #0f1016; 
+}
+
+/* Selection */
+::selection {
+    background-color: #0f1016;
+    color: #ffffff;
+}
+
+/* Simple Reveal Animation Classes (used with Intersection Observer) */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Add staggered delay for children if needed */
+.reveal-delay-100 { transition-delay: 100ms; }
+.reveal-delay-200 { transition-delay: 200ms; }
+.reveal-delay-300 { transition-delay: 300ms; }
