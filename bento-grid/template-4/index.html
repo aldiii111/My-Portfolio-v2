@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFTIE | Creative UI Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">Softie<span>.</span></div>
+        <button class="nav-toggle" id="nav-toggle">
+            <i data-lucide="menu"></i>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">Hey!</a></li>
+            <li><a href="#about">Me</a></li>
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#contact">Chat</a></li>
+        </ul>
+    </header>
+
+    <main class="wrapper">
+        <div class="bento-grid">
+            <!-- Hero Card -->
+            <div class="card hero-card" id="hero">
+                <div class="content">
+                    <div class="wave-emoji">👋</div>
+                    <h1>I design <span>soft</span> things for a <span>hard</span> world.</h1>
+                    <p>Focusing on accessible, friendly, and human-centric digital interfaces that make technology feel like a warm hug.</p>
+                </div>
+            </div>
+
+            <!-- Profile Photo -->
+            <div class="card photo-card">
+                <img src="assets/profile.png" alt="Chloe">
+            </div>
+
+            <!-- About Card -->
+            <div class="card about-card" id="about">
+                <div class="icon-box"><i data-lucide="heart"></i></div>
+                <h3>Let's be friends.</h3>
+                <p>I'm a UI Developer with a love for pastel palettes and smooth animations. I believe that digital tools should be as delightful to use as they are to look at.</p>
+            </div>
+
+            <!-- Tech Bubble -->
+            <div class="card tech-card">
+                <div class="pills">
+                    <span class="pill">React</span>
+                    <span class="pill">Framer</span>
+                    <span class="pill">Figma</span>
+                    <span class="pill">CSS-in-JS</span>
+                </div>
+            </div>
+
+            <!-- Featured Work -->
+            <div class="card project-card main" id="portfolio">
+                <div class="pj-visual">
+                    <img src="assets/project1.png" alt="Yoga App">
+                </div>
+                <div class="pj-bottom">
+                    <h4>ZenApp UI</h4>
+                    <p>Health & Wellness</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="card project-card small">
+                <div class="pj-visual">
+                    <img src="assets/project2.png" alt="Dashboard">
+                </div>
+                <div class="pj-bottom">
+                    <h4>CloudDash</h4>
+                    <p>SaaS / Analytics</p>
+                </div>
+            </div>
+
+            <!-- Contact Card -->
+            <div class="card contact-card" id="contact">
+                <h3>Message me!</h3>
+                <p>Available for coffee & collabs.</p>
+                <div class="social-pills">
+                    <a href="#" class="spill"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="spill"><i data-lucide="dribbble"></i></a>
+                    <a href="#" class="spill"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Made with ✨ and Soft UI.</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

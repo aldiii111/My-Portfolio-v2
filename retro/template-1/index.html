@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>~ My Awesome Homepage ~</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="desktop">
+        <!-- Taskbar / Navbar -->
+        <header id="taskbar">
+            <button id="start-button">
+                <span class="icon">🪟</span> Start
+            </button>
+            <nav id="navbar">
+                <ul id="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div id="clock-tray">
+                <span id="tray-icon">🔊</span>
+                <span id="clock">12:00 PM</span>
+            </div>
+        </header>
+
+        <!-- Start Menu (Mobile/Desktop Menu) -->
+        <div id="start-menu">
+            <div class="sidebar">WINDOWS 95</div>
+            <ul class="menu-items">
+                <li><a href="#hero"><span class="icon">🏠</span> Home</a></li>
+                <li><a href="#about"><span class="icon">📂</span> About Me</a></li>
+                <li><a href="#portfolio"><span class="icon">💻</span> My Work</a></li>
+                <li><a href="#contact"><span class="icon">✉️</span> Contact</a></li>
+                <li class="separator"></li>
+                <li><a href="#"><span class="icon">🚪</span> Shutdown...</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Workspace -->
+        <main id="workspace">
+            
+            <!-- Hero Window -->
+            <section class="window" id="hero">
+                <div class="title-bar">
+                    <div class="title-text">Welcome.exe</div>
+                    <div class="title-controls">
+                        <button>_</button>
+                        <button>□</button>
+                        <button class="close-btn">x</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <marquee scrollamount="5">*** WELCOME TO MY AWESOME HOMEPAGE! *** PLEASE SIGN MY GUESTBOOK! *** BEST VIEWED IN NETSCAPE NAVIGATOR ***</marquee>
+                    <div class="hero-main">
+                        <div id="hero-image-placeholder">
+                            <!-- This will be a CSS-pixel art style portrait -->
+                            <div class="pixel-portrait"></div>
+                        </div>
+                        <div class="hero-text">
+                            <h1>Hello! I'm a Web Developer</h1>
+                            <p class="blink">SYSTEM STATUS: ONLINE</p>
+                            <p>Connecting to the information superhighway...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Window -->
+            <section class="window" id="about">
+                <div class="title-bar">
+                    <div class="title-text">About_Me.txt</div>
+                    <div class="title-controls">
+                        <button>_</button>
+                        <button>□</button>
+                        <button class="close-btn">x</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <h3>Personal Profile:</h3>
+                    <p>Building the web since the days of dial-up! I love HTML, CSS, and optimized pixels. Currently exploring the frontier of the World Wide Web.</p>
+                    <div class="well">
+                        <p><strong>Latest Visitor:</strong> <span>Netscape_Lover_99</span></p>
+                        <p>"Nice page! I love the buttons!"</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Portfolio Window -->
+            <section class="window" id="portfolio">
+                <div class="title-bar">
+                    <div class="title-text">Archive</div>
+                    <div class="title-controls">
+                        <button>_</button>
+                        <button>□</button>
+                        <button class="close-btn">x</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div class="portfolio-grid">
+                        <div class="project-item">
+                            <div class="item-icon">📁</div>
+                            <p>Project_1.html</p>
+                            <span class="new-tag">NEW!</span>
+                        </div>
+                        <div class="project-item">
+                            <div class="item-icon">📁</div>
+                            <p>Old_Stuff.zip</p>
+                        </div>
+                        <div class="project-item">
+                            <div class="item-icon">🏗️</div>
+                            <p>Under_Const</p>
+                        </div>
+                        <div class="project-item">
+                            <div class="item-icon">📂</div>
+                            <p>Docs</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Window -->
+            <section class="window" id="contact">
+                <div class="title-bar">
+                    <div class="title-text">Send_Message</div>
+                    <div class="title-controls">
+                        <button>_</button>
+                        <button>□</button>
+                        <button class="close-btn">x</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <form onsubmit="return false">
+                        <div class="field">
+                            <label>Name:</label>
+                            <input type="text">
+                        </div>
+                        <div class="field">
+                            <label>E-Mail:</label>
+                            <input type="email">
+                        </div>
+                        <div class="field">
+                            <label>Message:</label>
+                            <textarea rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="system-btn">Submit</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+
+        <footer id="status-bar">
+            <span>You are visitor #<span id="v-count">000427</span></span>
+            <span class="sticker">BEST VIEWED IN IE 4.0</span>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

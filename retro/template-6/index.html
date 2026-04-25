@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALTA-DEV | Web Directory & Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="site-header">
+        <div class="header-top">
+            <span class="date-today">Saturday, April 18, 2026</span>
+            <div class="user-actions">
+                <a href="#">Join Now</a> | <a href="#">Login</a>
+            </div>
+        </div>
+        <div class="branding-bar">
+            <div class="logo">ALTA-DEV<span>!</span></div>
+            <div class="ad-banner">BEST WEB PORTAL OF '97!</div>
+        </div>
+        <nav class="main-nav">
+            <button id="hamburger-menu">EXPLORE_SITE</button>
+            <ul id="nav-list">
+                <li><a href="#hero">Start_Page</a></li>
+                <li><a href="#about">Bio_Entry</a></li>
+                <li><a href="#portfolio">Web_Links</a></li>
+                <li><a href="#contact">Contact_Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="hero" class="portal-box">
+            <div class="search-area">
+                <h2>Search the Portfolio:</h2>
+                <div class="search-form">
+                    <input type="text" placeholder="Keywords (e.g. JavaScript, HTML)..." id="search-input">
+                    <button id="search-btn">ALTA_SEARCH</button>
+                </div>
+                <p class="search-note">4,291,032 pages indexed!</p>
+            </div>
+            <div class="welcome-msg">
+                <h1>Welcome to CreativeUser's Digital Directory</h1>
+                <p>The original source for high-quality web development links and innovative project archives.</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="portal-box bordered">
+            <h3 class="box-title">Featured Profile</h3>
+            <div class="profile-layout">
+                <div class="portrait">
+                    <div class="css-photo"></div>
+                </div>
+                <div class="bio-text">
+                    <h4>CREATIVE_USER // LEAD_ARCHITECT</h4>
+                    <p>Developer, Designer, and Web Pioneer. Specialize in building robust directory structures and intuitive portals. Expert in the Information Superhighway.</p>
+                    <ul class="stats-list">
+                        <li><strong>Uptime:</strong> 100%</li>
+                        <li><strong>Location:</strong> The Internet</li>
+                        <li><strong>Tools:</strong> Notepad++, Netscape</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="directory-list">
+            <h3 class="box-title">Category: My_Web_Projects</h3>
+            <div class="category-grid">
+                <div class="category">
+                    <h5 class="cat-header">Web_Applications (2)</h5>
+                    <ul>
+                        <li><a href="#">NeoPortal_99</a> - A complete site manager.</li>
+                        <li><a href="#">Dynamic_Table_v1</a> - Optimized for IE4.</li>
+                    </ul>
+                </div>
+                <div class="category">
+                    <h5 class="cat-header">Experimental (3)</h5>
+                    <ul>
+                        <li><a href="#">JS_Clock_Script</a> - Real-time timing.</li>
+                        <li><a href="#">Animated_GIF_Archive</a></li>
+                        <li><a href="#">Frame_Set_Layouts</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="portal-box bordered">
+            <h3 class="box-title">Submit to the Directory</h3>
+            <form id="submit-form" onsubmit="return false">
+                <table class="form-table">
+                    <tr>
+                        <td class="lbl">Your Name:</td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td class="lbl">Site URL:</td>
+                        <td><input type="url"></td>
+                    </tr>
+                    <tr>
+                        <td class="lbl">Description:</td>
+                        <td><textarea rows="3"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><button type="submit" class="portal-btn">Add to Index</button></td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-links">
+            <a href="#">About Us</a> | <a href="#">Help</a> | <a href="#">Feedback</a>
+        </div>
+        <p>Copyright &copy; 1997 ALTA-DEV Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

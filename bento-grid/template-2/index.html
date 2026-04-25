@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Portfolio | Neural Architect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="cyber-theme">
+    <div class="scanlines"></div>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">NEO<span>_</span>SYSTEM</div>
+            <button class="menu-toggle" id="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">// CORE</a></li>
+                <li><a href="#about">// DATA</a></li>
+                <li><a href="#portfolio">// REPO</a></li>
+                <li><a href="#contact">// UPLINK</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="bento-container">
+        <div class="bento-grid">
+            <!-- Hero Card -->
+            <div class="card hero-card" id="hero">
+                <div class="glitch-wrapper">
+                    <span class="status-blink">SYSTEM: ACTIVE</span>
+                    <h1 class="glitch" data-text="NEURAL ARCHITECT">NEURAL ARCHITECT</h1>
+                    <p>Decrypting complex problems into elegant digital structures. Specialist in high-performance neural interfaces and decentralized systems.</p>
+                    <div class="actions">
+                        <a href="#contact" class="cyber-btn">UPLINK_NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Card -->
+            <div class="card profile-card">
+                <div class="image-overlay"></div>
+                <img src="assets/profile.png" alt="Cyber Profile">
+                <div class="corner-accents"></div>
+            </div>
+
+            <!-- Stats Card -->
+            <div class="card stats-card">
+                <div class="stat">
+                    <span class="label">UPTIME</span>
+                    <span class="value">99.9%</span>
+                </div>
+                <div class="stat">
+                    <span class="label">NODES</span>
+                    <span class="value">124</span>
+                </div>
+            </div>
+
+            <!-- About Card -->
+            <div class="card about-card" id="about">
+                <div class="card-header">
+                    <i data-lucide="terminal"></i>
+                    <h3>BIO_SCAN</h3>
+                </div>
+                <p>Senior Systems Architect with 8+ years of experience in the digital frontier. Expert in Node.js, Rust, and WebAssembly. Focusing on low-latency synchronization and secure neural links.</p>
+                <div class="tech-tags">
+                    <span>RUST</span>
+                    <span>WASM</span>
+                    <span>NODE</span>
+                    <span>CRYPTO</span>
+                </div>
+            </div>
+
+            <!-- Portfolio Card Header -->
+            <div class="card port-header" id="portfolio">
+                <h2>PROJECT_REPO</h2>
+                <div class="line"></div>
+            </div>
+
+            <!-- Project 1 -->
+            <div class="card project-card">
+                <div class="pj-img">
+                    <img src="assets/project1.png" alt="Network Monitor">
+                </div>
+                <div class="pj-info">
+                    <h4>Cybernetic OS</h4>
+                    <p>Real-time traffic analyzer</p>
+                    <a href="#"><i data-lucide="external-link"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="card project-card alternate">
+                <div class="pj-img">
+                    <img src="assets/project2.png" alt="Neural Link">
+                </div>
+                <div class="pj-info">
+                    <h4>Neural Link</h4>
+                    <p>Node activity visualization</p>
+                    <a href="#"><i data-lucide="external-link"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact Card -->
+            <div class="card contact-card" id="contact">
+                <h3>ESTABLISH_UPLINK</h3>
+                <div class="input-group">
+                    <label>ACCESS_KEY</label>
+                    <input type="text" placeholder="your@email.net">
+                </div>
+                <div class="socials">
+                    <a href="#"><i data-lucide="github"></i></a>
+                    <a href="#"><i data-lucide="linkedin"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="cyber-footer">
+        <p>© 2024 NEO_SYSTEM // ALL RIGHTS ENCRYPTED</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

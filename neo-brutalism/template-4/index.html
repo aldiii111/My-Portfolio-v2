@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAUHAUS | PRIMARY_POP</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;900&family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bauhaus-theme">
+    <!-- Geometric Background Pattern -->
+    <div class="pattern-bg"></div>
+
+    <header id="nav-system">
+        <div class="nav-pill neo-border shadow-pop">
+            <div class="logo">BAUHAUS_</div>
+            <nav class="links">
+                <a href="#hero">FORM</a>
+                <a href="#about">CORE</a>
+                <a href="#portfolio">OBJECT</a>
+                <a href="#contact">TALK</a>
+            </nav>
+            <button id="hamburger-btn">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <div id="mobile-overlay" class="bau-overlay">
+        <nav>
+            <a href="#hero">FORM</a>
+            <a href="#about">CORE</a>
+            <a href="#portfolio">OBJECT</a>
+            <a href="#contact">TALK</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero: The Form -->
+        <section id="hero">
+            <div class="hero-flex">
+                <div class="skew-box red-bg neo-border shadow-pop">
+                    <span class="top-label">CONCEPT_01</span>
+                    <h1>FUNCTION <br>FOLLOWS <br><span>FEELING.</span></h1>
+                </div>
+                <div class="hero-sub yel-bg neo-border shadow-pop">
+                    <p>Digital architecture built on primary principles and brutalist structure.</p>
+                    <a href="#portfolio" class="pill-btn blue-bg neo-border shadow-pop">EXPLORE_OBJ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About: The Core -->
+        <section id="about" class="container">
+            <div class="core-grid">
+                <div class="core-text blue-bg neo-border shadow-pop">
+                    <h2>02_IDENTITY</h2>
+                    <p>I am a developer focused on the geometry of the web. I build layouts that challenge the square and colors that demand attention.</p>
+                    <div class="skill-stack">
+                        <span class="bau-tag red-bg neo-border">React</span>
+                        <span class="bau-tag yel-bg neo-border">Three.js</span>
+                        <span class="bau-tag">Figma</span>
+                    </div>
+                </div>
+                <div class="core-viz neo-border shadow-pop">
+                    <div class="viz-shapes">
+                        <div class="s-circ red-bg"></div>
+                        <div class="s-rect blue-bg"></div>
+                        <div class="s-tri yel-bg"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio: The Object -->
+        <section id="portfolio" class="container">
+            <div class="header-split">
+                <h2 class="label-big">OBJECTS_</h2>
+                <div class="line red-bg"></div>
+            </div>
+            <div class="object-grid">
+                <div class="object-card neo-border shadow-pop yel-bg">
+                    <div class="obj-media"></div>
+                    <h3>GRID_STRUCTURE_v1</h3>
+                    <p>Responsive layout engine using primary geometric logic.</p>
+                </div>
+                <div class="object-card neo-border shadow-pop blue-bg">
+                    <div class="obj-media"></div>
+                    <h3>CHROME_BAUHAUS</h3>
+                    <p>A stylized interface for creative studio management.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact: The Talk -->
+        <section id="contact" class="container">
+            <div class="talk-panel neo-border shadow-pop red-bg">
+                <h2 class="centered">START_SYNC_</h2>
+                <form class="bau-form" onsubmit="return false">
+                    <div class="input-wrap">
+                        <input type="text" placeholder="IDENTITY_NAME" class="neo-border">
+                    </div>
+                    <div class="input-wrap">
+                        <input type="email" placeholder="IDENTITY_ADDR" class="neo-border">
+                    </div>
+                    <div class="input-wrap">
+                        <textarea rows="3" placeholder="OBJECTIVE_DATA" class="neo-border"></textarea>
+                    </div>
+                    <button type="submit" class="pill-btn yel-bg neo-border shadow-pop">TRANSMIT_DATA</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bau-footer">
+        <p>STAY_BAUHAUS_2026 // PRIMARY_CORE_SYSTEMS</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

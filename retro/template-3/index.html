@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMINAL | Access Granted</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="matrix-bg">
+    <div class="scanlines"></div>
+
+    <header class="cmd-header">
+        <div class="status-path">C:\USER\ROOT\PORTFOLIO> _</div>
+        <button class="menu-trigger" id="menu-trigger">[ MENU ]</button>
+        <nav id="cmd-nav">
+            <ul>
+                <li><a href="#hero">/INIT</a></li>
+                <li><a href="#about">/WHOAMI</a></li>
+                <li><a href="#portfolio">/LS -LA</a></li>
+                <li><a href="#contact">/MAIL</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="terminal">
+        <section id="hero" class="sec-block">
+            <div class="ascii-art">
+<pre>
+  ___  ____  ____  ____  ____ 
+ / __)(  _ \(  __)(  _ \(  _ \
+( (__  )   / ) _)  )   / )   /
+ \___)(__\_)(____)(__\_)(__\_)
+</pre>
+            </div>
+            <div class="type-wrap">
+                <h1 id="type-title">Hacking the mainframe...</h1>
+                <p class="blink-cursor">> WELCOME TO THE UNDEGROUND.</p>
+                <p>Establishing secure connection to PORTFOLIO_SERVER...</p>
+            </div>
+        </section>
+
+        <section id="about" class="sec-block">
+            <h2 class="block-title">0x01 // WHOAMI</h2>
+            <div class="about-data">
+                <p><span class="label">NAME:</span> CR34T1V3_D3V</p>
+                <p><span class="label">LEVEL:</span> 99</p>
+                <p><span class="label">SKILLS:</span> HTML, CSS, JS, COBOL, ASSEMBLY</p>
+                <p class="desc">I specialize in low-level web architecture and digital infiltration. My code is stealthy, efficient, and unbreakable.</p>
+            </div>
+        </section>
+
+        <section id="portfolio" class="sec-block">
+            <h2 class="block-title">0x02 // LS -PROJECTS</h2>
+            <div class="project-list">
+                <div class="p-item">
+                    <span class="p-id">[PRJ_01]</span>
+                    <span class="p-name">NEO_DASHBOARD_v4.2</span>
+                </div>
+                <div class="p-item">
+                    <span class="p-id">[PRJ_02]</span>
+                    <span class="p-name">FIREWALL_CRACKER_BETA</span>
+                </div>
+                <div class="p-item">
+                    <span class="p-id">[EXE_03]</span>
+                    <span class="p-name">ENCRYPTED_GUESTBOOK</span>
+                    <span class="badge">DECRYPTING...</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="sec-block">
+            <h2 class="block-title">0x03 // EXFILTRATE_DATA</h2>
+            <div class="form-container">
+                <p>Enter data packet below:</p>
+                <form onsubmit="return false">
+                    <div class="input-line">
+                        <span class="prompt">SUBJECT:</span>
+                        <input type="text">
+                    </div>
+                    <div class="input-line">
+                        <span class="prompt">RETURN_ADDR:</span>
+                        <input type="email">
+                    </div>
+                    <div class="input-line">
+                        <span class="prompt">PAYLOAD:</span>
+                        <textarea rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="cmd-btn">[ TRANSMIT ]</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="cmd-footer">
+        <p>SECURE TERMINAL // (C) 1996 // NO LOGS KEPT</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

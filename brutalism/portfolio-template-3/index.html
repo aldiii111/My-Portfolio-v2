@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE DIRECTOR | Premium Bento Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Bento Navigation -->
+        <header class="bento-nav">
+            <div class="box" style="grid-column: span 3; background: var(--text); color: #fff;">DIRECTOR.STUDIO</div>
+            <div class="box" style="grid-column: span 3;">INDEX &copy;</div>
+            <div class="box" style="grid-column: span 3;">ABOUT</div>
+            <div class="box" style="grid-column: span 3; background: var(--accent); color: #fff;">CONTACT</div>
+        </header>
+
+        <!-- Hero Bento -->
+        <section class="hero-grid">
+            <div class="hero-main">
+                <span style="font-size: 0.8rem; letter-spacing: 0.3em; margin-bottom: 20px;">[ CREATIVE LEAD ]</span>
+                <h1>ORCHESTRATING<br>DIGITAL<br><span class="accent-line">CHAOS.</span></h1>
+            </div>
+            <div class="hero-side box">
+                <div style="text-align: center;">
+                    <p style="font-size: 3rem; font-weight: 900;">10+</p>
+                    <p>YEARS OF IMPACT</p>
+                </div>
+            </div>
+            <div class="hero-bottom box">
+                <p>WE DON'T FOLLOW PATTERNS. WE CREATE THEM.</p>
+            </div>
+            <div class="box" style="grid-column: span 4; background: #fff;">
+                <p>JAKARTA / IDN</p>
+            </div>
+        </section>
+
+        <!-- Project Showcase (Overlapping) -->
+        <section class="project-showcase">
+            <div class="backdrop-text">WORKS</div>
+            
+            <div class="floating-card">
+                <span style="color: var(--accent); font-weight: 900;">PROJ_001</span>
+                <h2 style="font-size: 3rem; margin: 20px 0;">NEON SYNDICATE</h2>
+                <p>A full-brand overhaul for the world's first AI-driven music label. Raw, neon, and unapologetic.</p>
+                <div style="height: 250px; background: #eee; margin-top: 40px; border: 2px solid #000; overflow: hidden;">
+                    <img src="assets/hero.png" alt="Project 1" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            <div class="floating-card">
+                <span style="color: var(--secondary); font-weight: 900;">PROJ_002</span>
+                <h2 style="font-size: 3rem; margin: 20px 0;">VOID ENGINE</h2>
+                <p>Visual architecture for a decentralised gaming framework. Breaking the third dimension.</p>
+                <div style="height: 250px; background: #333; margin-top: 40px; border: 2px solid #fff;"></div>
+            </div>
+
+            <div class="floating-card">
+                <span style="color: var(--accent); font-weight: 900;">PROJ_003</span>
+                <h2 style="font-size: 3rem; margin: 20px 0;">KINETIC FLOW</h2>
+                <p>Motion-first design system for a global logistics giant. Speed translated into pixels.</p>
+                <div style="height: 250px; background: #eee; margin-top: 40px; border: 2px solid #000;"></div>
+            </div>
+        </section>
+
+        <section style="padding: 100px 0; border-top: 3px solid #000; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 40px;">
+            <h2 style="font-size: 5rem; font-weight: 900; line-height: 0.8;">START<br>THE SHOW.</h2>
+            <a href="#" class="box" style="width: 300px; height: 100px; font-size: 1.5rem; background: var(--accent); color: #fff;">INBOX ME</a>
+        </section>
+    </div>
+
+    <script>
+        // Smooth parallax for floating cards
+        window.addEventListener('scroll', () => {
+            const cards = document.querySelectorAll('.floating-card');
+            cards.forEach((card, index) => {
+                const speed = (index + 1) * 0.1;
+                const yPos = window.pageYOffset * speed;
+                card.style.transform = `translateY(-${yPos}px)`;
+            });
+        });
+
+        // Hover elastic effect for boxes
+        const boxes = document.querySelectorAll('.box');
+        boxes.forEach(box => {
+            box.addEventListener('mouseenter', () => {
+                box.style.transform = 'scale(1.05) rotate(1deg)';
+            });
+            box.addEventListener('mouseleave', () => {
+                box.style.transform = '';
+            });
+        });
+    </script>
+</body>
+</html>

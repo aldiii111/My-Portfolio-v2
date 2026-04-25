@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNO_BRUTAL | Cyber Premium Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tech-grid"></div>
+
+    <div class="container">
+        <header>
+            <div style="font-weight: 700; color: var(--accent);">[ TECH_BRUT_V05 ]</div>
+            <div class="status-bar">
+                <span>CPU: OK</span>
+                <span>LATENCY: 0.12ms</span>
+                <span>LINK: SECURE</span>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div style="font-size: 0.8rem; margin-bottom: 20px; color: var(--accent);">>> SYSTEM INITIALIZED</div>
+            <h1 class="glitch-text" data-text="CYBER.CRAFT">CYBER.CRAFT</h1>
+            <div style="display: flex; gap: 40px; align-items: flex-start; flex-wrap: wrap; margin-top: 40px;">
+                <p style="max-width: 600px; font-weight: 400; line-height: 1.6;">A convergence of raw brutalism and technical precision. We architect digital infrastructures that exist on the edge of the decentralized web.</p>
+                <div style="width: 300px; height: 150px; border: 2px solid var(--accent); overflow: hidden;">
+                    <img src="assets/hero.png" alt="Hero" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </section>
+
+        <section id="work" style="padding-bottom: 15rem;">
+            <div style="margin-bottom: 40px; border-left: 4px solid var(--accent); padding-left: 20px;">
+                <h2 style="font-family: 'Syne'; font-size: 2rem;">RELEASES_</h2>
+            </div>
+
+            <!-- Tech Project 01 -->
+            <div class="tech-card">
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <h3 style="font-size: 2.5rem; font-family: 'Syne'; margin-bottom: 10px;">NEURAL_GATE</h3>
+                <p>Developing a low-latency bridge for cross-chain identity verification.</p>
+                <div class="project-meta">
+                    <span>SECTOR: WEB3</span>
+                    <span>TECH: RUST // TS</span>
+                    <span>YEAR: 2024</span>
+                </div>
+            </div>
+
+            <!-- Tech Project 02 -->
+            <div class="tech-card" style="border-color: var(--secondary);">
+                <div class="corner corner-tl" style="border-color: var(--secondary);"></div>
+                <div class="corner corner-tr" style="border-color: var(--secondary);"></div>
+                <h3 style="font-size: 2.5rem; font-family: 'Syne'; margin-bottom: 10px;">VOID_MAPPER</h3>
+                <p>Interactive visualization for encrypted data streams in private clusters.</p>
+                <div class="project-meta">
+                    <span>SECTOR: DATA</span>
+                    <span>TECH: THREE.JS // GLSL</span>
+                    <span>YEAR: 2023</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer style="background: #000; padding: 100px 40px; border-top: 20px solid var(--accent);">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 40px;">
+            <div>
+                <h2 style="font-family: 'Syne'; font-size: clamp(3rem, 10vw, 6rem); color: var(--accent);">WANT TO<br>UPGRADE?</h2>
+            </div>
+            <a href="#" class="btn-tech">ESTABLISH_LINK</a>
+        </div>
+        <div class="container" style="margin-top: 80px; font-size: 0.7rem; opacity: 0.4; letter-spacing: 0.5em;">
+            &copy; 2024 TECHNOBRUTALIST ARCHIVE. END_OF_FILE.
+        </div>
+    </footer>
+
+    <script>
+        // Typing effect for cards - bespoke feel
+        const cards = document.querySelectorAll('.tech-card p');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('typed')) {
+                    const text = entry.target.innerText;
+                    entry.target.innerText = '';
+                    entry.target.classList.add('typed');
+                    let i = 0;
+                    const type = () => {
+                        if (i < text.length) {
+                            entry.target.innerText += text.charAt(i);
+                            i++;
+                            setTimeout(type, 20);
+                        }
+                    };
+                    type();
+                }
+            });
+        }, { threshold: 0.5 });
+
+        cards.forEach(card => observer.observe(card));
+
+        // Random glitch effect on hero
+        const mainTitle = document.querySelector('h1');
+        setInterval(() => {
+            if (Math.random() > 0.95) {
+                mainTitle.style.transform = `translateX(${Math.random() * 10 - 5}px)`;
+                setTimeout(() => mainTitle.style.transform = 'none', 50);
+            }
+        }, 100);
+    </script>
+</body>
+</html>

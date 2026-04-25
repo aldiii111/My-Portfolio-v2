@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWISS / AVANT-GARDE | Premium Minimal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="bleed-text">SWISS</div>
+
+    <header>
+        <nav>
+            <div class="logo">MODERN<br>AVANT.</div>
+            <div style="font-weight: 700; text-transform: uppercase; font-size: 0.8rem; display: flex; gap: 40px;">
+                <a href="#work" style="text-decoration: none; color: inherit;">Index</a>
+                <a href="#about" style="text-decoration: none; color: inherit;">Theory</a>
+                <a href="#contact" style="text-decoration: none; color: inherit;">Signals</a>
+            </div>
+        </nav>
+
+        <div class="hero-main">
+            <p style="font-weight: 700; margin-bottom: 20px; font-size: 0.9rem;">[ DESIGN SYSTEM v2.0 ]</p>
+            <h1 class="hero-title">PRECISION<br>OVER<br>ORNAMENT.</h1>
+        </div>
+
+        <div class="hero-footer">
+            <div class="stat-block">
+                <div class="stat-item">
+                    <span>SECTOR</span>
+                    <p>Visual Architecture</p>
+                </div>
+                <div class="stat-item">
+                    <span>LOCATION</span>
+                    <p>GMT +7:00</p>
+                </div>
+            </div>
+            <div style="text-align: right; font-weight: 700; border-top: 1px solid var(--text); padding-top: 10px;">
+                SCROLL TO NAVIGATE
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="work">
+            <div class="asymmetric-layout">
+                <div style="grid-column: 1 / 13; margin-bottom: 100px;">
+                    <h2 style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent);">Selected Index</h2>
+                </div>
+
+                <!-- Work Item 01 -->
+                <div class="work-item">
+                    <span class="work-number">01</span>
+                    <div class="work-img-container">
+                        <img src="assets/hero.png" alt="Project 1">
+                    </div>
+                    <div class="work-info">
+                        <h3>KINETIC SYSTEM</h3>
+                        <span class="category">Brand Identity / Digital</span>
+                    </div>
+                </div>
+
+                <!-- Work Item 02 -->
+                <div class="work-item offset">
+                    <span class="work-number">02</span>
+                    <div class="work-img-container">
+                        <img src="https://via.placeholder.com/800x1000?text=INTERFACE+SKELETON" alt="Project 2">
+                    </div>
+                    <div class="work-info">
+                        <h3>VOID INTERFACE</h3>
+                        <span class="category">Web Platform / Dev</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="asymmetric-layout">
+                <div style="grid-column: 4 / 10;">
+                    <h2 style="font-size: 4rem; font-weight: 700; line-height: 0.9; margin-bottom: 40px;">WE CRAFT<br>PLATFORMS,<br><span style="color: var(--accent);">NOT PAGES.</span></h2>
+                    <p style="font-size: 1.5rem; line-height: 1.4; font-weight: 300;">Adhering to the principles of the International Typographic Style, we prioritize legibility and objectivity through strict grid-based composition.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 100px 40px; border-top: 0.5px solid var(--line); display: flex; justify-content: space-between; align-items: flex-end;">
+        <div style="font-size: 5rem; font-weight: 700; letter-spacing: -0.05em; line-height: 0.8;">LET'S<br>TALK.</div>
+        <div style="display: flex; gap: 80px; font-weight: 700; text-transform: uppercase; font-size: 0.8rem;">
+            <a href="#" style="color: inherit; text-decoration: none;">TWITTER</a>
+            <a href="#" style="color: inherit; text-decoration: none;">DRIBBBLE</a>
+            <a href="#" style="color: inherit; text-decoration: none;">EMAIL</a>
+        </div>
+    </footer>
+
+    <script>
+        // Custom Cursor Logic
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Intersection Observer for staggered entry
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.work-item, .hero-title').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(50px)';
+            el.style.transition = 'all 1.2s cubic-bezier(0.19, 1, 0.22, 1)';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE ARCHITECT | Premium Brutalist Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="A premium architectural brutalist portfolio featuring high structural detail and precision.">
+</head>
+<body>
+    <!-- Background Grid Lines -->
+    <div class="grid-lines">
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+    </div>
+
+    <div class="container">
+        <nav style="display: flex; justify-content: space-between; align-items: center; padding: 40px 0; position: relative; z-index: 10;">
+            <div style="font-family: 'Syne'; font-weight: 800; font-size: 1.5rem;">[ ARCH_V1 ]</div>
+            <div style="display: flex; gap: 40px; font-weight: 800; text-transform: uppercase; font-size: 0.8rem;">
+                <a href="#projects" style="text-decoration: none; color: inherit;">Projects</a>
+                <a href="#about" style="text-decoration: none; color: inherit;">Studio</a>
+                <a href="#contact" style="text-decoration: none; color: inherit;">Call</a>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <h1 id="hero-title">
+                DIGITAL<br>
+                <span class="text-outline">CRAFTSMAN</span>
+            </h1>
+            <div class="hero-meta">
+                <div>
+                    <span>01 / DEVELOPER</span>
+                    <span>02 / DESIGNER</span>
+                </div>
+                <div>
+                    <span>JAKARTA, IDN</span>
+                    <span>118.24"E // -6.20"S</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee Break -->
+    </div>
+    
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span>✦ AVAILABLE FOR NEW SKELETONS ✦ BUILDING THE UNBUILDABLE ✦ RAW IMPACT ✦ 2024 COLLECTIVE ✦ AVAILABLE FOR NEW SKELETONS ✦ BUILDING THE UNBUILDABLE ✦ RAW IMPACT ✦ 2024 COLLECTIVE ✦</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <section id="projects">
+            <span class="section-label">SELECTED Blueprints</span>
+            <div class="asymmetric-grid">
+                <!-- Large Project Card -->
+                <div class="project-large neo-card" style="margin-top: 40px;">
+                    <span class="card-label">001</span>
+                    <h2 style="font-size: 3rem; margin-bottom: 1rem; font-family: 'Syne';">NEO_QUANTIC</h2>
+                    <p style="font-weight: 500; opacity: 0.7; border-left: 3px solid var(--accent); padding-left: 20px;">Redefining data visualization through architectural web systems. A case study in structural honesty.</p>
+                    <div style="height: 300px; background: #eee; margin-top: 40px; border: 2px solid var(--text); overflow: hidden;">
+                        <img src="assets/project1.png" alt="Project 1" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Small Project Card -->
+                <div class="project-small neo-card">
+                    <span class="card-label">002</span>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; font-family: 'Syne';">VOID_LABS</h3>
+                    <p style="font-size: 0.8rem;">Experimental UI.</p>
+                    <div style="height: 200px; background: #ddd; margin-top: 20px; border: 2px solid var(--text);"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="asymmetric-grid">
+                <div style="grid-column: 1 / 7;">
+                    <span class="section-label">THE MISSION</span>
+                    <h2 style="font-size: 4rem; line-height: 0.9; margin-bottom: 2rem; font-family: 'Syne';">BUILDING<br>WITH<br><span class="highlight" style="color: var(--accent);">INTENTION</span></h2>
+                </div>
+                <div style="grid-column: 7 / 13; align-self: center;">
+                    <p style="font-size: 1.2rem; line-height: 1.6; font-weight: 500;">Brutalist design is not about aggression; it's about transparency. We reveal the markup, the grid, and the logic that powers your brand.</p>
+                    <a href="#" class="btn-premium" style="margin-top: 40px;">READ THE MANIFESTO</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="text-align: center;">
+            <h2 class="text-outline" style="font-size: clamp(3rem, 15vw, 10rem);">CONNECT</h2>
+            <div style="margin-top: 50px; display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+                <a href="#" class="btn-premium">EMAIL</a>
+                <a href="#" class="btn-premium" style="background: var(--accent); color: #fff;">LINKEDIN</a>
+            </div>
+        </section>
+
+        <footer style="padding: 100px 0; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font-weight: 800; text-transform: uppercase; font-size: 0.7rem; opacity: 0.5;">
+            <div>&copy; 2024 / THE ARCHITECT</div>
+            <div style="display: flex; gap: 40px;">
+                <span>JAKARTA</span>
+                <span>TOKYO</span>
+                <span>BERLIN</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

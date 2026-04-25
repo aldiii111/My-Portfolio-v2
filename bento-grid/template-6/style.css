@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure glass cards have proper rendering */
+@layer base {
+    * {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+@layer components {
+    /* Sidebar active button state */
+    .sidebar-btn.active {
+        @apply bg-sidebar-hover text-white;
+    }
+
+    .mobile-nav-btn.active {
+        @apply bg-sidebar-hover text-white;
+    }
+}
