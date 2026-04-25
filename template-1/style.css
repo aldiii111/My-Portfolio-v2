@@ -293,6 +293,12 @@ h1 { font-family: Arial, sans-serif; font-size: 20px; margin-bottom: 8px; }
     cursor: pointer;
     text-align: center;
     position: relative;
+    text-decoration: none;
+    color: inherit;
+}
+
+.project-item:hover p {
+    text-decoration: underline;
 }
 
 .item-icon { font-size: 32px; }
@@ -360,9 +366,114 @@ input, textarea {
     border: 1px solid var(--win-white);
 }
 
-/* Mobile Styling */
+/* Desktop Icons */
+#desktop-icons {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    z-index: 1;
+}
+
+.desktop-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70px;
+    cursor: pointer;
+    text-align: center;
+    color: white;
+    font-size: 11px;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px #000;
+}
+
+.desktop-icon img {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 4px;
+}
+
+.desktop-icon:hover span {
+    background-color: var(--win-blue);
+    outline: 1px dotted white;
+}
+
+/* Sticky Note */
+#sticky-note {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    width: 180px;
+    background: #ffffa5;
+    border: 1px solid #d4d48a;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+    transform: rotate(2deg);
+    z-index: 5;
+    font-family: 'Comic Sans MS', cursive, sans-serif; /* For that handwritten feel */
+}
+
+.note-header {
+    background: #fdfd86;
+    border-bottom: 1px solid #d4d48a;
+    padding: 4px 8px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.note-content {
+    padding: 10px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+/* Skills Bars */
+.skill-item {
+    margin-bottom: 12px;
+}
+
+.skill-item label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.progress-bar-container {
+    height: 18px;
+    background: #fff;
+    border: 2px inset var(--win-grey);
+    padding: 2px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: var(--win-blue);
+}
+
+/* CRT Effect Overlay */
+body::after {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%), 
+                linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+    z-index: 10000;
+    background-size: 100% 4px, 3px 100%;
+    pointer-events: none;
+}
+
+/* Mobile Adjustments */
 @media (max-width: 768px) {
+    #desktop-icons { display: none; }
+    #sticky-note { position: static; transform: none; margin: 10px auto; width: 90%; }
     #navbar { display: none; }
     #workspace { grid-template-columns: 1fr; padding: 10px; padding-bottom: 80px;}
     .hero-main { flex-direction: column; text-align: center; }
 }
+

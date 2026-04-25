@@ -77,8 +77,39 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             
             // Close menu on mobile after click
-            startMenu.classList.remove('active');
-            startButton.classList.remove('active');
+            if (startMenu && startButton) {
+                startMenu.classList.remove('active');
+                startButton.classList.remove('active');
+            }
+        });
+    });
+
+    // Desktop Icon Click Handlers
+    const desktopIcons = document.querySelectorAll('.desktop-icon');
+    desktopIcons.forEach(icon => {
+        icon.addEventListener('dblclick', () => {
+            const targetId = icon.getAttribute('data-target');
+            if (targetId) {
+                const targetWin = document.getElementById(targetId);
+                if (targetWin) {
+                    targetWin.style.display = 'flex';
+                    windows.forEach(w => w.style.zIndex = "10");
+                    targetWin.style.zIndex = "100";
+                }
+            }
+        });
+        
+        // Single click for mobile/easier access
+        icon.addEventListener('click', () => {
+            const targetId = icon.getAttribute('data-target');
+            if (targetId && window.innerWidth < 768) {
+                const targetWin = document.getElementById(targetId);
+                if (targetWin) {
+                    targetWin.style.display = 'flex';
+                    windows.forEach(w => w.style.zIndex = "10");
+                    targetWin.style.zIndex = "100";
+                }
+            }
         });
     });
 

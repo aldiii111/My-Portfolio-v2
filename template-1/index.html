@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>~ My Awesome Homepage ~</title>
+    <title>Aldi Kurniawan | Junior Web Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,6 +17,7 @@
                 <ul id="nav-links">
                     <li><a href="#hero">Home</a></li>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
                     <li><a href="#portfolio">Work</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
@@ -33,6 +34,7 @@
             <ul class="menu-items">
                 <li><a href="#hero"><span class="icon">🏠</span> Home</a></li>
                 <li><a href="#about"><span class="icon">📂</span> About Me</a></li>
+                <li><a href="#skills"><span class="icon">🛠️</span> My Skills</a></li>
                 <li><a href="#portfolio"><span class="icon">💻</span> My Work</a></li>
                 <li><a href="#contact"><span class="icon">✉️</span> Contact</a></li>
                 <li class="separator"></li>
@@ -42,6 +44,29 @@
 
         <!-- Main Workspace -->
         <main id="workspace">
+            <!-- Desktop Icons Overlay -->
+            <div id="desktop-icons">
+                <div class="desktop-icon" data-target="about">
+                    <img src="https://win98icons.alexmeub.com/icons/png/computer_explorer-5.png" alt="My Computer">
+                    <span>My Computer</span>
+                </div>
+                <div class="desktop-icon" data-target="portfolio">
+                    <img src="https://win98icons.alexmeub.com/icons/png/directory_open_file_mydocs-4.png" alt="My Projects">
+                    <span>My Projects</span>
+                </div>
+                <div class="desktop-icon">
+                    <img src="https://win98icons.alexmeub.com/icons/png/recycle_bin_empty-4.png" alt="Recycle Bin">
+                    <span>Recycle Bin</span>
+                </div>
+            </div>
+            
+            <!-- Sticky Note -->
+            <div id="sticky-note">
+                <div class="note-header">REMINDER</div>
+                <div class="note-content">
+                    Jangan lupa minum air & terus belajar JavaScript! 🚀
+                </div>
+            </div>
             
             <!-- Hero Window -->
             <section class="window" id="hero">
@@ -61,9 +86,10 @@
                             <div class="pixel-portrait"></div>
                         </div>
                         <div class="hero-text">
-                            <h1>Hello! I'm a Web Developer</h1>
-                            <p class="blink">SYSTEM STATUS: ONLINE</p>
-                            <p>Connecting to the information superhighway...</p>
+                            <h1>Hello! I'm Aldi Kurniawan</h1>
+                            <p class="blink">SYSTEM STATUS: READY TO CODE</p>
+                            <p>Connecting to the information superhighway... [CONNECTED]</p>
+                            <p>Junior Web Developer based in Sukoharjo.</p>
                         </div>
                     </div>
                 </div>
@@ -81,10 +107,10 @@
                 </div>
                 <div class="window-content">
                     <h3>Personal Profile:</h3>
-                    <p>Building the web since the days of dial-up! I love HTML, CSS, and optimized pixels. Currently exploring the frontier of the World Wide Web.</p>
+                    <p>I am a 16-year-old student at <strong>SMK Muhammadiyah 1 Sukoharjo</strong> (Class 10/X). I am a passionate Junior Web Developer focused on creating beautiful and user-friendly web experiences.</p>
                     <div class="well">
-                        <p><strong>Latest Visitor:</strong> <span>Netscape_Lover_99</span></p>
-                        <p>"Nice page! I love the buttons!"</p>
+                        <p><strong>Current Goal:</strong> Mastering modern web technologies and building impactful digital products.</p>
+                        <p><strong>Interests:</strong> UI/UX Design, Front-End Development, Retro Aesthetics.</p>
                     </div>
                 </div>
             </section>
@@ -101,22 +127,22 @@
                 </div>
                 <div class="window-content">
                     <div class="portfolio-grid">
+                        <a href="https://github.com/aldiii111/MaduraShop" target="_blank" class="project-item">
+                            <div class="item-icon">🛒</div>
+                            <p>Madura_Shop.exe</p>
+                            <span class="new-tag">FEATURED</span>
+                        </a>
                         <div class="project-item">
                             <div class="item-icon">📁</div>
-                            <p>Project_1.html</p>
-                            <span class="new-tag">NEW!</span>
-                        </div>
-                        <div class="project-item">
-                            <div class="item-icon">📁</div>
-                            <p>Old_Stuff.zip</p>
-                        </div>
-                        <div class="project-item">
-                            <div class="item-icon">🏗️</div>
-                            <p>Under_Const</p>
+                            <p>Personal_Web.html</p>
                         </div>
                         <div class="project-item">
                             <div class="item-icon">📂</div>
-                            <p>Docs</p>
+                            <p>Components</p>
+                        </div>
+                        <div class="project-item">
+                            <div class="item-icon">🏗️</div>
+                            <p>More_Soon...</p>
                         </div>
                     </div>
                 </div>
@@ -136,18 +162,62 @@
                     <form onsubmit="return false">
                         <div class="field">
                             <label>Name:</label>
-                            <input type="text">
+                            <input type="text" placeholder="Visitor">
                         </div>
                         <div class="field">
                             <label>E-Mail:</label>
-                            <input type="email">
+                            <input type="email" placeholder="visitor@web.com">
                         </div>
                         <div class="field">
                             <label>Message:</label>
-                            <textarea rows="4"></textarea>
+                            <textarea rows="4" placeholder="Type your message here..."></textarea>
                         </div>
-                        <button type="submit" class="system-btn">Submit</button>
+                        <div style="display: flex; gap: 10px; align-items: center;">
+                            <button type="submit" class="system-btn">Send</button>
+                            <a href="https://github.com/aldiii111" target="_blank" class="system-btn" style="text-decoration: none; color: black; display: flex; align-items: center; gap: 5px;">
+                                <span class="icon">💻</span> GitHub
+                            </a>
+                        </div>
                     </form>
+                </div>
+            </section>
+
+            <!-- Skills Window -->
+            <section class="window" id="skills">
+                <div class="title-bar">
+                    <div class="title-text">System_Skills.dll</div>
+                    <div class="title-controls">
+                        <button>_</button>
+                        <button>□</button>
+                        <button class="close-btn">x</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <p>Technical Capabilities:</p>
+                    <div class="skill-item">
+                        <label>HTML/CSS</label>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <label>JavaScript</label>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <label>Tailwind CSS</label>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <label>Git/GitHub</label>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 75%;"></div>
+                        </div>
+                    </div>
                 </div>
             </section>
 
